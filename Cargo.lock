@@ -87,6 +87,39 @@ dependencies = [
 ]
 
 [[package]]
+name = "grumo-store-cli"
+version = "2.0.0"
+dependencies = [
+ "grumo-store-core",
+]
+
+[[package]]
+name = "grumo-store-core"
+version = "2.0.0"
+dependencies = [
+ "crc32fast",
+ "fs2",
+ "getrandom",
+ "sha2",
+ "thiserror",
+]
+
+[[package]]
+name = "grumo-store-ffi"
+version = "2.0.0"
+dependencies = [
+ "grumo-store-core",
+]
+
+[[package]]
+name = "grumo-store-python"
+version = "2.0.0"
+dependencies = [
+ "grumo-store-core",
+ "pyo3",
+]
+
+[[package]]
 name = "heck"
 version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -248,22 +281,23 @@ checksum = "adb6935a6f5c20170eeceb1a3835a49e12e19d792f6dd344ccc76a985ca5a6ca"
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "57fbff919f794f6ba95147b59dae8081ef492bc1074df2c8b37ce353e448a76c"
 dependencies = [
  "thiserror-impl",
 ]
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "297f3dfdf5dc109245ee931890ac18b1c6f7402c64f9d30f011c9130f85afe1e"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.6",
+ "unicode-ident",
 ]
 
 [[package]]
@@ -283,39 +317,6 @@ name = "version_check"
 version = "0.9.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
-
-[[package]]
-name = "grumo-store-cli"
-version = "2.0.0"
-dependencies = [
- "grumo-store-core",
-]
-
-[[package]]
-name = "grumo-store-core"
-version = "2.0.0"
-dependencies = [
- "crc32fast",
- "fs2",
- "getrandom",
- "sha2",
- "thiserror",
-]
-
-[[package]]
-name = "grumo-store-ffi"
-version = "2.0.0"
-dependencies = [
- "grumo-store-core",
-]
-
-[[package]]
-name = "grumo-store-python"
-version = "2.0.0"
-dependencies = [
- "pyo3",
- "grumo-store-core",
-]
 
 [[package]]
 name = "winapi"
